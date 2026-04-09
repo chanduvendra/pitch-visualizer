@@ -21,9 +21,8 @@ Paste a customer story → Get a multi-panel storyboard with generated images.
 ## 🛠️ Setup Instructions
 
 1. Clone repo
-
-git clone https://github.com/chanduvendra/pitch-visualizer.git
-cd pitch-visualizer
+   git clone https://github.com/chanduvendra/pitch-visualizer.git
+   cd pitch-visualizer
 
 2. Install dependencies
    pip install -r requirements.txt
