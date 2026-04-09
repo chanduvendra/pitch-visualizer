@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pitch Visualizer</title>
+    <link rel="stylesheet" href="pitch-visualizer\static\styles.css">
+</head>
+
+<body>
+
+    <h1>🎬 The Pitch Visualizer</h1>
+
+    <form method="POST">
+        <textarea name="story" placeholder="Paste your story here..." required></textarea>
+
+        <br><br>
+
+        <label>Select Style:</label>
+        <select name="style">
+            <option value="cinematic">Cinematic</option>
+            <option value="photorealistic">Photorealistic</option>
+            <option value="cartoon">Cartoon</option>
+            <option value="digital art">Digital Art</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Generate Storyboard</button>
+    </form>
+
+    <hr>
+
+    <div class="storyboard">
+        {% for panel in storyboard %}
+        <div class="panel">
+            <img src="{{ panel.image }}" alt="scene">
+            <p>{{ panel.text }}</p>
+        </div>
+        {% endfor %}
+    </div>
+
+</body>
+
+</html>
