@@ -22,7 +22,7 @@ Paste a customer story → Get a multi-panel storyboard with generated images.
 
 1. Clone repo
 
-git clone https://github.com/your-username/pitch-visualizer.git
+git clone https://github.com/chanduvendra/pitch-visualizer.git
 cd pitch-visualizer
 
 2. Install dependencies
